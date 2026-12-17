@@ -1,3 +1,5 @@
+
+// Exercise 10: Create an array of objects representing a library of books. Each book should have properties for title, author, and year published. Then, log the title of the first book and the author of the second book to the console.
 let library = [
     {
         title: "The Great Gatsby",
