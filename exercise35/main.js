@@ -16,3 +16,13 @@ document.querySelector('#image');
     image.style.borderRadius = `${borderRadius}px`;
 
 }
+
+function setLightMode() {
+    document.body.style.backgroundColor = "";
+    document.body.style.color = "black"
+}
+
+const setDarkMode = () => {
+    document.body.style.backgroundColor = "black";
+    document.body.style.color = "white"
+}
