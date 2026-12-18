@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercise 35</title>
+
+    <style>
+      .preview {
+        display: flex;
+        width: 250px;
+        padding: 100px;
+        border: 2px solid cadetblue;
+        justify-content: center;
+        align-items: center;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Interactive Color Picker</h1>
+    <span>Choose a color:</span>
+    <input id="color" type="color">
+    <div class="preview" id="preview">
+      <h2>Color Preview</h2>
+    </div>
+    <h1>Color History</h1>
+
+    <span id="colorDisplay"></span>
+
+    <button type="button" id="clearBtn">Clear History</button>
+
+    <script src="main.js"></script>
+  </body>
+</html>
